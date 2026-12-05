@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@source "./";
+
+@theme {
+  --font-sans: "DM Sans", Arial, sans-serif;
+  --font-display: "Manrope", "DM Sans", sans-serif;
+}
+
