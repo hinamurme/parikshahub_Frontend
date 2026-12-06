@@ -7,8 +7,8 @@ export default defineConfig({
   plugins: [react(), tailwindcss()],
   server: {
     proxy: {
-      '/api': 'http://localhost:4000',
-      '/health': 'http://localhost:4000',
+      '/api': 'https://parikshahub-backend-1.onrender.com',
+      '/health': 'https://parikshahub-backend-1.onrender.com',
       // Payment gateway SIMULATOR (assessment only - never a real gateway)
       '/gateway': { target: 'http://localhost:5001', rewrite: (path) => path.replace(/^\/gateway/, '') },
     },
